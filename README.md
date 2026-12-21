@@ -21,6 +21,6 @@
 
 화면 오른쪽 아래 **개발자에게 문의하기**를 이용해 주세요. 이름과 계정 번호를 가린 뒤 전송하세요. 공개 이슈는 안내용입니다.
 
-[ENKIK 홈페이지](https://redchiken.github.io/ENKIK-Release/) · [개인정보 처리방침](https://redchiken.github.io/ENKIK-Release/privacy.html)
+[ENKIK 홈페이지](https://redchiken.github.io/ENKIK-Release/) · [개인정보 처리방침](https://redchiken.github.io/ENKIK-Release/privacy.html) · [이용약관](https://redchiken.github.io/ENKIK-Release/terms.html)
 
 RedChiken이 운영하는 비공식 도구입니다. 게임 명칭과 이미지의 권리는 각 권리자에게 있습니다.

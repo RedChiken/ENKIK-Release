@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#fcfaf7">
 <meta name="referrer" content="no-referrer">
+<meta name="google-site-verification" content="4wZfX9vPYbrrKEV69ZuTpAcmw-KC3dvD1qMQPfhCE0s" />
 <title>ENKIK · 니케 편성과 전투 기록</title>
 <meta name="description" content="보유 니케에 맞는 큐브 배치를 찾고, 아레나 편성을 시험하고, 지난 전투와 유니온 레이드 기록을 돌아보세요. Windows용 ENKIK 다운로드와 첫 사용 안내입니다.">
 <meta property="og:title" content="ENKIK · 니케 편성과 전투 기록">
@@ -13,7 +14,7 @@
 <meta property="og:url" content="https://redchiken.github.io/ENKIK-Release/">
 <link rel="icon" type="image/png" href="images/icon.png">
 <link rel="canonical" href="https://redchiken.github.io/ENKIK-Release/">
-<link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="site.css?v=20261222">
 </head>
 <body>
 <a class="skip" href="#main">본문으로 이동</a>
@@ -30,10 +31,12 @@
 <h1 id="intro">내 니케에 맞는<br><em>편성</em>을 찾아보세요</h1>
 <p>보유한 니케에 맞춰 큐브를 배치하고, 아레나 편성을 바꿔 가며 지난 경기와 비교해 보세요.</p>
 <div class="actions"><a class="button" href="https://github.com/RedChiken/ENKIK-Release/releases/latest/download/ENKIK.exe"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg> Windows용 다운로드</a><a class="intro-link" href="#start">처음 사용하시나요? <span aria-hidden="true">↓</span></a></div>
-<small>ENKIK 1.0　·　Windows 64비트　·　ENKIK.exe 한 개</small>
+<small>Windows 64비트　·　ENKIK.exe 한 개</small>
+<nav class="legal-links" aria-label="다운로드 전 확인"><a href="privacy.html">개인정보 처리방침</a><a href="terms.html">이용약관</a></nav>
 </div>
 <figure class="key-art"><div class="orbit"></div>
 <img class="hero-art" fetchpriority="high" src="images/rapi-red-hood.webp" width="2048" height="2048" alt="라피 : 레드 후드">
+<p class="rapi-line">네, 또 접니다 지휘관</p>
 <figcaption><span class="mark" aria-hidden="true"></span>라피 : 레드 후드</figcaption>
 </figure>
 </div>
@@ -82,7 +85,7 @@
 <ol>
 <li><h3>폴더에 저장하고 실행</h3><p>PC에 새 폴더를 만들고 다운로드한 <b>ENKIK.exe</b>를 넣으세요. 파일을 두 번 누르면 앱이 열립니다.</p></li>
 <li><h3>니케 계정 확인</h3><p>앱에서 블라블라 링크에 로그인하세요. 표시된 서버와 닉네임이 내 게임 계정과 같은지 확인하세요.</p></li>
-<li><h3>Google 계정 연결</h3><p>본인 확인과 기록 복구에 쓸 계정을 선택하세요. 개인 저장소에 기록을 올릴지는 나중에 따로 정할 수 있어요.</p></li>
+<li><h3>Google 계정 연결</h3><p>계정을 확인하고 복구 키를 보관하려면 Google Drive의 앱 전용 공간에 접근하도록 허용하세요. 전투 기록의 동기화는 나중에 선택할 수 있어요.</p></li>
 <li><h3>내 니케 불러오기</h3><p><b>옵션 → 기본</b>에서 지휘관 정보와 니케 육성 정보를 차례로 갱신하세요. 이제 큐브에서 추천 배치를 확인해 보세요.</p></li>
 </ol>
 <div class="tip"><b>?</b><p><strong>버튼이 낯설 때</strong> 화면 제목 옆 물음표를 누르세요. 지금 보고 있는 메뉴의 사용 순서를 알려 줍니다.</p></div>
@@ -104,16 +107,17 @@
 <a href="https://github.com/RedChiken/ENKIK-Release/issues">알려진 문제 보기 <span aria-hidden="true">↗</span></a>
 </div><div>
 <details open><summary>어떤 파일을 받아야 하나요?</summary><p>이 페이지에서 <a href="https://github.com/RedChiken/ENKIK-Release/releases/latest/download/ENKIK.exe">Windows용 다운로드</a>를 누르면 됩니다. 받은 ENKIK.exe 한 개로 시작할 수 있어요. 새 버전이 나오면 앱을 열 때 안내합니다.</p></details>
+<details><summary>Google Drive에 어떤 정보가 저장되나요?</summary><p>처음 동기화할 때 계정 연결 정보와 복구 키를 앱 전용 공간에 보관합니다. Google Drive 동기화를 선택하면 기록을 암호화해 내 Drive의 ENKIK DB 폴더에 저장합니다. 개발자에게 문의를 보낼 때는 Google 로그인 상태로 전송 자격을 확인합니다. <a href="privacy.html#account">권한별 사용 목적</a>과 <a href="privacy.html#contact">연결 해제 방법</a>을 확인하세요.</p></details>
 <details><summary>로그인 화면이 열리지 않으면 어떻게 하나요?</summary><p>인터넷 연결을 확인하고 ENKIK을 닫았다가 다시 열어 보세요. 니케 계정이 보이지 않으면 블라블라 링크의 게임 연동에서 서버와 닉네임을 확인하세요. Windows나 Google이 실행 또는 로그인을 차단하면 보안 설정을 유지하세요.</p></details>
 <details><summary>게임 속 큐브 배치도 바뀌나요?</summary><p>ENKIK에서 비교한 결과는 게임에 자동으로 반영되지 않습니다. 추천 배치의 변경 목록을 보고 게임 안에서 직접 옮기세요.</p></details>
 <details><summary>예상 승률과 실제 승패가 다른 이유는 뭔가요?</summary><p>확인하지 못한 상대의 육성은 내 계정 정보를 참고하고, 큐브는 상대 기록과 추정값을 활용합니다. 싱크로 레벨과 전투력, 출전 순서를 확인하세요. 승률은 편성을 비교하는 데 쓰는 예상치입니다.</p></details>
 <details><summary>기록을 다른 PC로 옮기려면 어떻게 하나요?</summary><p>기본 기록은 실행 파일 옆 Data 폴더에 남습니다. 앱을 종료한 뒤 폴더째 옮기세요. <b>옵션 → 데이터 동기화</b>에서 Google Drive 또는 내 비공개 GitHub 저장소를 선택하면 같은 니케 계정과 Google 계정으로 복구할 수도 있어요. 원본 영상은 따로 보관하세요.</p></details>
 <details><summary>유니온 메뉴가 보이지 않아요.</summary><p>유니온 운영진만 볼 수 있습니다. 운영진이라면 지휘관 정보를 갱신하고 옵션에서 유니온 표시를 켰는지 확인하세요.</p></details>
 </div></section>
-<section class="last"><div class="wrap"><div><h2>ENKIK 1.0</h2><p>Windows 64비트에서 사용할 수 있어요.</p></div><a class="button" href="https://github.com/RedChiken/ENKIK-Release/releases/latest/download/ENKIK.exe"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg> Windows용 다운로드</a></div></section>
+<section class="last"><div class="wrap"><div><h2>ENKIK</h2><p>Windows 64비트에서 사용할 수 있어요.</p></div><a class="button" href="https://github.com/RedChiken/ENKIK-Release/releases/latest/download/ENKIK.exe"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg> Windows용 다운로드</a></div></section>
 </main>
 <footer><div class="wrap"><a class="word" href="#main"><span aria-hidden="true"></span>ENKIK</a>
 <p>RedChiken이 운영하는 비공식 도구입니다.<br>승리의 여신: 니케의 명칭과 게임 이미지의 권리는 각 권리자에게 있습니다.</p>
-<nav aria-label="이용 정보"><a href="privacy.html">개인정보 처리방침</a><a href="https://github.com/RedChiken/ENKIK-Release/issues">알려진 문제</a></nav></div></footer>
+<nav aria-label="이용 정보"><a href="privacy.html">개인정보 처리방침</a><a href="terms.html">이용약관</a><a href="https://github.com/RedChiken/ENKIK-Release/issues">알려진 문제</a></nav></div></footer>
 </body>
 </html>
