@@ -1,21 +1,26 @@
 # ENKIK
 
-승리의 여신 니케의 육성, 큐브 배치와 아레나 기록을 정리하는 개인용 도구입니다. 현재 비공개 시험 단계입니다.
+승리의 여신: 니케의 큐브 배치와 아레나 편성, 전투 기록을 내 PC에서 관리하세요.
 
-- [설치 환경과 기능 안내](index.html)
-- [개인정보 처리방침](privacy.html)
-- [공개 버전 목록](https://github.com/RedChiken/ENKIK-Release/releases)
+**[Windows용 ENKIK 다운로드](https://github.com/RedChiken/ENKIK-Release/releases/latest/download/ENKIK.exe)**　 ·　[그림으로 보는 사용법](https://redchiken.github.io/ENKIK-Release/#start)　 ·　[알려진 문제](https://github.com/RedChiken/ENKIK-Release/issues)
 
-## 1.0 시험 범위
+## 처음 사용하기
 
-Windows x64에서는 전용 폴더에 `ENKIK.exe`를 두고 실행하세요. WebView2, 블라블라 링크에 연결된 니케 계정, Google 계정이 필요합니다. 앱을 옮길 때는 종료 후 Data 폴더를 함께 보관하세요. 개인 기록을 이 저장소에 올리지 마세요.
+1. Windows 64비트 PC에서 새 폴더를 만들고 **ENKIK.exe** 한 개를 저장한 뒤 두 번 누르세요.
+2. 블라블라 링크에서 연결된 니케 계정을 확인하고, 복구에 쓸 Google 계정을 선택하세요.
+3. **옵션 → 기본**에서 지휘관과 니케 육성 정보를 갱신하세요.
+4. 큐브 메뉴에서 레이드와 아레나의 추천 배치를 확인해 보세요. 각 화면 제목 옆 물음표에서 자세한 설명을 볼 수 있습니다.
 
-macOS 11 이상용 ZIP은 Apple Silicon과 Intel을 지원하는 오프라인 미리보기입니다. 기본 큐브 배치와 도감을 확인할 수 있습니다. 계정 연결, 동기화, 전투 판독과 자동 업데이트는 Windows에서만 지원합니다.
+## 주요 기능
 
-첫 실행 전에 파일의 출처와 SHA-256을 확인하세요. Windows 공인 코드 서명 및 Apple 공증은 적용되지 않았습니다. 운영체제가 실행을 차단하면 보안 설정을 유지하세요.
+- [큐브](https://redchiken.github.io/ENKIK-Release/#cube)에서 어떤 니케의 큐브를 먼저 옮길지 확인하세요.
+- [니케 도감](https://redchiken.github.io/ENKIK-Release/#atlas)에서 니케의 스킬과 속성을 살펴보세요.
+- [아레나](https://redchiken.github.io/ENKIK-Release/#arena)에서 루키와 스페셜 편성을 시험하고 결과를 기록하세요.
+- [전투 영상 등록](https://redchiken.github.io/ENKIK-Release/#video)에서 라운드별 통계와 로그를 남기세요.
+- [유니온](https://redchiken.github.io/ENKIK-Release/#union)에서 운영진은 차수별 순위와 멤버 참여 내역을 확인할 수 있습니다.
 
-## 문의
+화면 오른쪽 아래 **개발자에게 문의하기**를 이용해 주세요. 이름과 계정 번호를 가린 뒤 전송하세요. 공개 이슈는 안내용입니다.
 
-앱의 **개발자에게 문의하기**를 사용하세요. 캡처에 이름이나 계정 번호가 보이면 전송 전에 가려 주세요. 리포트에는 개별 답변을 제공하지 않습니다.
+[ENKIK 홈페이지](https://redchiken.github.io/ENKIK-Release/) · [개인정보 처리방침](https://redchiken.github.io/ENKIK-Release/privacy.html)
 
-RedChiken이 운영하는 비공식 도구입니다. 게임 명칭과 게임 원본 리소스의 권리는 각 권리자에게 있습니다.
+RedChiken이 운영하는 비공식 도구입니다. 게임 명칭과 이미지의 권리는 각 권리자에게 있습니다.
