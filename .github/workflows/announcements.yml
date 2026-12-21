@@ -1,0 +1,22 @@
+name: 공개 안내 이슈 댓글 잠금
+on:
+  issues:
+    types: [opened, reopened, transferred]
+permissions:
+  issues: write
+jobs:
+  lock:
+    if: github.repository == 'RedChiken/ENKIK-Release' && !github.event.repository.private && !github.event.issue.locked
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - name: 운영진만 댓글을 작성할 수 있도록 설정
+        env:
+          GH_TOKEN: ${{ github.token }}
+          NUMBER: ${{ github.event.issue.number }}
+        run: |
+          for delay in 0 3 10; do
+            sleep "$delay"
+            gh api --method PUT "repos/RedChiken/ENKIK-Release/issues/$NUMBER/lock" --silent && exit 0
+          done
+          exit 1
