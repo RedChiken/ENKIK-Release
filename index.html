@@ -14,13 +14,13 @@
 <meta property="og:url" content="https://redchiken.github.io/ENKIK-Release/">
 <link rel="icon" type="image/png" href="images/icon.png">
 <link rel="canonical" href="https://redchiken.github.io/ENKIK-Release/">
-<link rel="stylesheet" href="site.css?v=20261230">
+<link rel="stylesheet" href="site.css?v=20270102">
 </head>
 <body>
 <a class="skip" href="#main">본문으로 이동</a>
 <header><div class="wrap bar">
 <a class="word" href="#main" aria-label="ENKIK 처음으로"><span aria-hidden="true"></span>ENKIK</a>
-<nav aria-label="주요 메뉴"><a href="#features">기능 소개</a><a href="#start">사용 방법</a><a href="#questions">자주 묻는 질문</a></nav>
+<nav aria-label="주요 메뉴"><a href="#features">기능 소개</a><a href="#start">사용 방법</a><a href="#questions">자주 묻는 질문</a><a href="#bug-report">버그 리포트</a></nav>
 <a class="small-dl" href="https://github.com/RedChiken/ENKIK-Release/releases/latest/download/ENKIK.exe"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg> 다운로드</a>
 </div></header>
 <main id="main">
@@ -31,7 +31,7 @@
 <h1 id="intro">내 니케에 맞는<br><em>편성</em>을 찾아보세요</h1>
 <p>ENKIK은 니케의 큐브 배치와 아레나 편성을 비교하고 전투 기록을 관리하는 Windows 앱입니다. <a href="#coop">협동전 다시보기</a>에서 참가자를 골라 니케 고객센터에 신고할 수 있어요.</p>
 <div class="actions"><a class="button" href="https://github.com/RedChiken/ENKIK-Release/releases/latest/download/ENKIK.exe"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg> Windows용 다운로드</a><a class="intro-link" href="#start">처음 사용하시나요? <span aria-hidden="true">↓</span></a></div>
-<small>Windows 64비트　·　ENKIK.exe 한 개<br><span id="release-version">클라이언트 1.1.2　·　데이터 1.9</span></small>
+<small>Windows 64비트　·　ENKIK.exe 한 개<br><span id="release-version">클라이언트 1.1.3　·　데이터 1.9</span></small>
 <nav class="legal-links" aria-label="다운로드 전 확인"><a href="privacy.html">개인정보 처리방침</a><a href="terms.html">이용약관</a><a href="#data-use">Google 계정과 이미지 처리</a></nav>
 </div>
 <figure class="key-art"><div class="orbit"></div>
@@ -153,7 +153,131 @@
 <details><summary>예상 승률과 실제 승패가 다른 이유는 뭔가요?</summary><p>확인하지 못한 상대의 육성은 내 계정 정보를 참고하고, 큐브는 상대 기록과 추정값을 활용합니다. 싱크로 레벨과 전투력, 출전 순서를 확인하세요. 승률은 편성을 비교하는 데 쓰는 예상치입니다.</p></details>
 <details><summary>기록을 다른 PC로 옮기려면 어떻게 하나요?</summary><p>기본 기록은 실행 파일 옆 Data 폴더에 남습니다. 앱을 종료한 뒤 폴더째 옮기세요. <b>옵션 → 데이터 동기화</b>에서 Google Drive 또는 내 비공개 GitHub 저장소를 선택하면 같은 니케 계정과 Google 계정으로 복구할 수도 있어요. 원본 영상은 따로 보관하세요.</p></details>
 <details><summary>유니온 메뉴가 보이지 않아요.</summary><p>유니온 운영진만 볼 수 있습니다. 운영진이라면 지휘관 정보를 갱신하고 옵션에서 유니온 표시를 켰는지 확인하세요.</p></details>
+<details><summary>앱이 실행되지 않거나 액세스 거부 오류가 떠요.</summary><p>ENKIK.exe가 <b>Program Files</b>, <b>C:\</b> 최상위, 또는 Windows 랜섬웨어 방지(제어된 폴더 액세스) 보호 폴더에 있으면 일반 실행이 거부될 수 있습니다. <b>C:\ENKIK</b> 같은 쓰기 가능한 전용 폴더로 옮겨 실행해 보세요. 계속 실행되지 않으면 아래 <a href="#bug-report">버그 리포트</a>로 오류 화면 내용을 보내 주세요.</p></details>
 </div></section>
+<section class="wrap section bug-report" id="bug-report" aria-labelledby="bug-report-title">
+<div class="bug-intro">
+<p class="kicker">실행 문제 제보</p>
+<h2 id="bug-report-title">앱이 실행되지 않을 때 버그 리포트</h2>
+<p>앱이 정상 실행될 때는 화면 오른쪽 아래 <b>개발자에게 문의하기</b>를 이용해 주세요. 앱 자체가 열리지 않아 인앱 문의를 쓸 수 없을 때 아래 양식으로 정리해 지원 메일로 보낼 수 있습니다.</p>
+<div class="bug-mail-box">
+<span class="bug-mail-label">접수 메일</span>
+<code id="bug-email">enkik-support@googlegroups.com</code>
+<button type="button" class="bug-mini" id="bug-copy-email">주소 복사</button>
+</div>
+<p class="bug-note">이 페이지에서 작성한 내용은 서버로 자동 전송되지 않습니다. 비밀번호·인증번호·복구 키·개인 이메일은 적지 마세요. 복사·메일 작성 시 <code>C:\Users\사용자명\</code> 경로는 자동으로 가립니다. 오류 팝업 스크린샷이 있다면 메일에 함께 첨부해 주세요.</p>
+</div>
+<form class="bug-form" id="bug-form" novalidate>
+<div class="bug-row">
+<label for="bug-kind">문제 유형</label>
+<select id="bug-kind" name="kind">
+<option value="앱 실행 불가 / 액세스 거부(OS ERROR 5)">앱 실행 불가 / 액세스 거부 (OS ERROR 5)</option>
+<option value="업데이트 실패 / 파일 교체 오류">업데이트 실패 / 파일 교체 오류</option>
+<option value="실행 후 화면·로그인 안 열림">실행 후 화면·로그인 안 열림</option>
+<option value="Windows 보안·백신 차단 의심">Windows 보안·백신 차단 의심</option>
+<option value="기타 실행 문제">기타 실행 문제</option>
+</select>
+</div>
+<div class="bug-split">
+<div class="bug-row">
+<label for="bug-env">Windows · ENKIK 버전 <small>(선택)</small></label>
+<input id="bug-env" name="env" type="text" maxlength="120" placeholder="예: Windows 11 64비트 / ENKIK 1.1.3">
+</div>
+<div class="bug-row">
+<label for="bug-path">실행 폴더 위치 <small>(선택)</small></label>
+<input id="bug-path" name="path" type="text" maxlength="200" placeholder="예: C:\ENKIK 또는 바탕화면">
+</div>
+</div>
+<div class="bug-row">
+<label for="bug-error">오류 메시지 또는 <code>Runtime\manager.log</code> 내용</label>
+<textarea id="bug-error" name="error" rows="5" maxlength="2500" placeholder="화면에 표시된 오류 메시지나 기록 위치의 manager.log 마지막 내용을 붙여 넣어 주세요."></textarea>
+</div>
+<div class="bug-row">
+<label for="bug-detail">발생 상황 설명 <small>(선택)</small></label>
+<textarea id="bug-detail" name="detail" rows="3" maxlength="1500" placeholder="예: 일반 실행 시 오류 발생, 관리자 권한 실행 시 정상 실행됨 / 사용 중인 백신 등"></textarea>
+</div>
+<div class="bug-actions">
+<button type="submit" class="button" id="bug-send">이메일 앱으로 리포트 보내기</button>
+<button type="button" class="bug-secondary" id="bug-copy">리포트 내용 복사하기</button>
+</div>
+<p class="bug-status" id="bug-status" role="status" aria-live="polite"></p>
+<noscript><p class="bug-status">JavaScript가 꺼져 있다면 문제 유형, Windows 버전, 실행 폴더, 오류 메시지를 적어 <a href="mailto:enkik-support@googlegroups.com?subject=%5BENKIK%20%EB%B2%84%EA%B7%B8%EB%A6%AC%ED%8F%AC%ED%8A%B8%5D%20%EC%8B%A4%ED%96%89%20%EB%AC%B8%EC%A0%9C">enkik-support@googlegroups.com</a>으로 보내 주세요.</p></noscript>
+</form>
+</section>
+<script>
+(()=>{
+const email="enkik-support@googlegroups.com";
+const form=document.getElementById("bug-form");
+const status=document.getElementById("bug-status");
+const copyBtn=document.getElementById("bug-copy");
+const copyEmailBtn=document.getElementById("bug-copy-email");
+if(!form)return;
+const mask=s=>s.replace(/([A-Za-z]:\\Users\\)([^\\\r\n]+)/gi,"$1<사용자>").replace(/(\/Users\/)([^\/\r\n]+)/gi,"$1<사용자>");
+const build=()=>{
+const kind=document.getElementById("bug-kind").value.trim();
+const env=mask(document.getElementById("bug-env").value.trim())||"(미입력)";
+const loc=mask(document.getElementById("bug-path").value.trim())||"(미입력)";
+const err=mask(document.getElementById("bug-error").value.trim());
+const detail=mask(document.getElementById("bug-detail").value.trim());
+if(!err&&!detail){status.textContent="오류 메시지 또는 발생 상황 설명 중 하나 이상을 입력해 주세요.";status.dataset.state="warn";document.getElementById("bug-error").focus();return null;}
+const ver=(document.getElementById("release-version")?.textContent||"1.1.3").trim();
+const subject=`[ENKIK 버그리포트] ${kind}`;
+const body=[
+"[ENKIK 실행 문제 버그 리포트]",
+`- 배포 페이지 기준: ${ver}`,
+`- 문제 유형: ${kind}`,
+`- Windows / ENKIK 버전: ${env}`,
+`- 실행 폴더 위치: ${loc}`,
+"",
+"[오류 메시지 / manager.log]",
+err||"(미입력)",
+"",
+"[발생 상황 설명]",
+detail||"(미입력)",
+"",
+"※ 오류 팝업 스크린샷이 있다면 이 메일에 함께 첨부해 주세요."
+].join("\n");
+return{subject,body};
+};
+const writeClip=async text=>{
+if(navigator.clipboard&&window.isSecureContext){await navigator.clipboard.writeText(text);return;}
+const ta=document.createElement("textarea");ta.value=text;ta.style.position="fixed";ta.style.opacity="0";document.body.appendChild(ta);ta.select();document.execCommand("copy");ta.remove();
+};
+form.addEventListener("submit",e=>{
+e.preventDefault();
+const r=build();if(!r)return;
+const href=`mailto:${email}?subject=${encodeURIComponent(r.subject)}&body=${encodeURIComponent(r.body)}`;
+if(href.length>1900){
+writeClip(`받는 사람: ${email}\n제목: ${r.subject}\n\n${r.body}`).then(()=>{
+status.textContent="내용이 길어 클립보드에 복사했습니다. 메일 앱이나 웹메일에서 enkik-support@googlegroups.com으로 붙여 넣어 보내 주세요.";status.dataset.state="ok";
+}).catch(()=>{
+status.textContent="내용이 깁니다. ‘리포트 내용 복사하기’를 눌러 웹메일로 보내 주세요.";status.dataset.state="warn";
+});
+window.location.href=`mailto:${email}?subject=${encodeURIComponent(r.subject)}`;
+return;
+}
+window.location.href=href;
+status.textContent="기본 메일 앱을 열었습니다. 메일 앱이 열리지 않으면 ‘리포트 내용 복사하기’를 눌러 웹메일로 보내 주세요.";status.dataset.state="ok";
+});
+copyBtn.addEventListener("click",async()=>{
+const r=build();if(!r)return;
+try{
+await writeClip(`제목: ${r.subject}\n\n${r.body}`);
+status.textContent=`리포트 내용을 복사했습니다. 웹메일에서 ${email} 앞으로 붙여 넣어 보내 주세요.`;status.dataset.state="ok";
+}catch{
+status.textContent="자동 복사에 실패했습니다. 입력 내용을 직접 복사해 지원 메일로 보내 주세요.";status.dataset.state="warn";
+}
+});
+copyEmailBtn.addEventListener("click",async()=>{
+try{
+await writeClip(email);
+status.textContent=`지원 메일 주소(${email})를 복사했습니다.`;status.dataset.state="ok";
+}catch{
+status.textContent=`지원 메일 주소: ${email}`;status.dataset.state="warn";
+}
+});
+})();
+</script>
 <section class="last"><div class="wrap"><div><h2>ENKIK</h2><p>Windows 64비트에서 사용할 수 있어요.</p></div><a class="button" href="https://github.com/RedChiken/ENKIK-Release/releases/latest/download/ENKIK.exe"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg> Windows용 다운로드</a></div></section>
 </main>
 <footer><div class="wrap"><a class="word" href="#main"><span aria-hidden="true"></span>ENKIK</a>
